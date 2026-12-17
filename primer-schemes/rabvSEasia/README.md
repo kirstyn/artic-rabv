@@ -81,3 +81,5 @@ To account for limited full-genome data from the Philippines, a 99% consensus N-
 ## 🗂️ Version Notes
 
 - **V1**: Initial release of the `rabvSEasia` primer set and reference.
+- **V2**: With alternative primers
+– **V3**: Major update to change the reference fasta and associated bed file. Corrects issues in old reference relating to N's.
